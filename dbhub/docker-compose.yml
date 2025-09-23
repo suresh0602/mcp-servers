@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  mcp-proxy:
+    build: .
+    container_name: dbhub-mcp-proxy
+    ports:
+      - "8080:8080"
+    environment:
+      - DSN=${DSN}
